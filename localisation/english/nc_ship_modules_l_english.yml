@@ -1,0 +1,10 @@
+﻿l_english:
+ EQ_MOD_CAT_light_ship_nuclear_engine_TITLE:0 "Destroyer Nuclear Engines"
+ EQ_MOD_CAT_cruiser_ship_nuclear_engine_TITLE:0 "Cruiser Nuclear Engines"
+ light_ship_nuclear_engine_1: "Nuclear Destroyer Reactor"
+ light_ship_nuclear_engine_1_short: "Destroyer Reactor"
+ light_ship_nuclear_engine_1_desc: "A nuclear reactor, capable of powering Destroyers without need them needing to refuel."
+ 
+ cruiser_ship_nuclear_engine_1: "Nuclear Cruiser Reactor"
+ cruiser_ship_nuclear_engine_1_short: "Cruiser Reactor"
+ cruiser_ship_nuclear_engine_1_desc: "A nuclear reactor, capable of powering cruisers without need them needing to refuel."
